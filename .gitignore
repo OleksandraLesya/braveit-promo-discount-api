@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyCharm
+.idea/
+
+# OS files
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker
+*.sqlite3
+
+# Tests / coverage
+.coverage
+htmlcov/

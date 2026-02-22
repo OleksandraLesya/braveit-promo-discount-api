@@ -1,0 +1,8 @@
+version: "3.9"
+
+services:
+  promo-api:
+    build: .
+    container_name: promo_discount_api
+    ports:
+      - "8000:8000"
